@@ -1,0 +1,51 @@
+Return-Path: <bounce@mailer-x77.xyz>
+Received: from mailer-x77.xyz (unknown [185.220.101.45])
+	by mx.exemplo.com.br with ESMTP id 4A1B2C3D
+	for <cliente@exemplo.com.br>; Sat, 28 Nov 2026 03:14:22 -0300
+Authentication-Results: mx.exemplo.com.br;
+	spf=fail smtp.mailfrom=mailer-x77.xyz;
+	dkim=none;
+	dmarc=fail header.from=itau-seguranca.com
+From: "Itau Seguranca" <alerta@itau-seguranca.com>
+Reply-To: suporte.cliente@gmail.com
+To: cliente@exemplo.com.br
+Subject: URGENTE: Sua conta será bloqueada em 24h
+Date: Sat, 28 Nov 2026 03:14:20 -0300
+Message-ID: <x77-99812@mailer-x77.xyz>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY1"
+
+--BOUNDARY1
+Content-Type: multipart/alternative; boundary="BOUNDARY2"
+
+--BOUNDARY2
+Content-Type: text/plain; charset="utf-8"
+
+Prezado cliente,
+
+Detectamos acesso não autorizado na sua conta. Ela será bloqueada imediatamente
+caso você não confirme seus dados nas próximas 24 horas.
+
+Clique aqui: https://bit.ly/3itau-seg
+
+--BOUNDARY2
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Prezado cliente,</p>
+<p>Detectamos <b>acesso não autorizado</b> na sua conta. Ela será bloqueada
+<b>imediatamente</b> caso você não <b>confirme seus dados</b>.</p>
+<p><a href="http://45.155.205.12/itau/login.php">https://www.itau.com.br/seguranca</a></p>
+<p><a href="https://bit.ly/3itau-seg">Clique aqui</a> para regularizar.</p>
+</body></html>
+
+--BOUNDARY2--
+
+--BOUNDARY1
+Content-Type: application/octet-stream; name="comprovante.pdf.exe"
+Content-Disposition: attachment; filename="comprovante.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAA
+
+--BOUNDARY1--

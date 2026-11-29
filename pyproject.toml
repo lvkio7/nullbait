@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullbait"
+version = "1.0.0"
+description = "nullbait - phishing email analyzer for the terminal (Blue Team / SOC)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Caio Santos (lvkio)" }]
+
+[project.urls]
+Homepage = "https://github.com/lvkio7/nullbait"
+
+[project.scripts]
+nullbait = "nullbait:main"
+
+[tool.setuptools]
+py-modules = ["nullbait"]

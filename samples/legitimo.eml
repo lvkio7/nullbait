@@ -1,0 +1,32 @@
+Return-Path: <noreply@github.com>
+Received: from out-21.smtp.github.com (out-21.smtp.github.com [192.30.252.204])
+	by mx.exemplo.com.br with ESMTPS id 7F8E9D0C
+	for <dev@exemplo.com.br>; Fri, 27 Nov 2026 14:02:10 -0300
+Authentication-Results: mx.exemplo.com.br;
+	spf=pass smtp.mailfrom=github.com;
+	dkim=pass header.d=github.com;
+	dmarc=pass header.from=github.com
+From: GitHub <noreply@github.com>
+To: dev@exemplo.com.br
+Subject: [lvkio7/requiem] New star on your repository
+Date: Fri, 27 Nov 2026 14:02:08 -0300
+Message-ID: <abc123@github.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="B"
+
+--B
+Content-Type: text/plain; charset="utf-8"
+
+Someone starred your repository lvkio7/requiem.
+
+View it on GitHub: https://github.com/lvkio7/requiem
+
+--B
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Someone starred your repository <b>lvkio7/requiem</b>.</p>
+<p><a href="https://github.com/lvkio7/requiem">github.com/lvkio7/requiem</a></p>
+</body></html>
+
+--B--
